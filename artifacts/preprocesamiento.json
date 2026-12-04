@@ -1,0 +1,34 @@
+{
+  "winsorizacion": {
+    "Promedio_nivel_glucosa": [
+      56.3,
+      239.19020000000003
+    ],
+    "IMC": [
+      15.0,
+      51.8
+    ]
+  },
+  "mapa_estado_civil": {
+    "Si": 1,
+    "No": 2,
+    "": 2
+  },
+  "mapa_tipo_trabajo": {
+    "Emprendedor": 1,
+    "Empresa_privada": 2,
+    "En_gobierno": 3,
+    "Nunca_trabajo": 4,
+    "cuidar_ninos": 4,
+    "": 4
+  },
+  "features_orden": [
+    "Flag_hipertension",
+    "Flag_problem_cardiaco",
+    "Edad_Encoded",
+    "Gluocosa_Encoded",
+    "IMC_Encoded",
+    "Estado_Encoded",
+    "TipoTrabajo_Encoded"
+  ]
+}
