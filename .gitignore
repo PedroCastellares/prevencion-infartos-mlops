@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MLOps artifacts, logs & local tracking
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
+mlruns/
+mlflow.db
+*.log
+artifacts/*.csv
+artifacts/*.pkl
+artifacts/*.png
+models/*.pkl
