@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.7614,
+  "precision": 0.0565,
+  "recall": 0.7771,
+  "f1": 0.1054,
+  "roc_auc": 0.8216,
+  "TN": 6487,
+  "FP": 2036,
+  "FN": 35,
+  "TP": 122,
+  "costo_estimado": 1543000,
+  "modelo": "DecisionTreeClassifier",
+  "recall_minimo": 0.65
+}
